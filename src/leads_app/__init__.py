@@ -18,4 +18,4 @@ def main() -> None:
     if not api_key:
         raise RuntimeError("LLM_API_KEY is missing. Add it to your .env file.")
     print(f"Key loaded, ends with: ...{api_key[-4:]}")
-    
+    print(os.getenv("APP_ENV", "production"))
